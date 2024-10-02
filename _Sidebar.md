@@ -40,12 +40,12 @@
 * [[Lista de usuarios|Semana-6#lista-de-usuarios-de-prueba]]
 ---
 ### Semana 7
-* [Evidencias Cache](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202414_E10/wiki/Evidencias-Cache)
+* [Evidencias Cache](Evidencias-Cache)
 
 ---
 ### Semana 8
 
 * [Retrospectiva](Retrospectiva-2-‐-Estrella-de-mar)
-* [Comparacion de retrospectivas](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202414_E10/wiki/Comparacion-retrospectivas)
+* [Comparacion de retrospectivas](Comparacion-retrospectivas)
 * [[Lecciones aprendidas | Lecciones-aprendidas]]
 * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ia_rojas2_uniandes_edu_co/ETtDW5ce7x1JrMc_C2lQ1HYBTE4NY2YU49MHl17WnhuC1Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tOx1GZ)
