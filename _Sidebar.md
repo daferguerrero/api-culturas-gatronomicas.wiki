@@ -26,7 +26,7 @@
 * [[Representación de Modelos|Semana-3#Representación-de-Modelos]]
 ---
 ### Semana 4
-* [Retrospectiva](https://github.com/MISW4403-Diseno-y-construccion-de-APIs/MISW4403_202414_E10/wiki/Restrospectiva)
+* [Retrospectiva](Restrospectiva)
 
 ---
 ### Semana 5 - Lanzamiento Iteración 2
